@@ -442,7 +442,7 @@ export default function TeachersPage() {
               <Input
                 id="create-phone"
                 type="tel"
-                placeholder="+1 (555) 123-4567"
+                placeholder="+91 9876897434"
                 value={formData.phone}
                 onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
               />

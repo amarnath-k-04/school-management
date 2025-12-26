@@ -290,7 +290,7 @@ export default function StudentsPage() {
                 <Label htmlFor="create-name">Full Name</Label>
                 <Input
                   id="create-name"
-                  placeholder="John Doe"
+                  placeholder="eg.,Karhik"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                 />
@@ -300,7 +300,7 @@ export default function StudentsPage() {
                 <Input
                   id="create-email"
                   type="email"
-                  placeholder="john@school.com"
+                  placeholder="karthik@gmail.com"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 />
@@ -334,7 +334,7 @@ export default function StudentsPage() {
                   <SelectContent>
                     <SelectItem value="A+">A+</SelectItem>
                     <SelectItem value="A">A</SelectItem>
-                    <SelectItem value="A-">A-</SelectItem>
+                    <SelectItem value="A-">A</SelectItem>
                     <SelectItem value="B+">B+</SelectItem>
                     <SelectItem value="B">B</SelectItem>
                     <SelectItem value="B-">B-</SelectItem>
@@ -350,7 +350,7 @@ export default function StudentsPage() {
                 <Input
                   id="create-phone"
                   type="tel"
-                  placeholder="+1 (555) 123-4567"
+                  placeholder="+91 9876095432"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                 />

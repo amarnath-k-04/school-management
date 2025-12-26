@@ -224,7 +224,7 @@ export default function DepartmentsPage() {
               <Label htmlFor="edit-head">Department Head</Label>
               <Input
                 id="edit-head"
-                placeholder="e.g., Dr. John Smith"
+                placeholder="e.g., Dr.Amarnath"
                 value={formData.head}
                 onChange={(e) => setFormData({ ...formData, head: e.target.value })}
               />
